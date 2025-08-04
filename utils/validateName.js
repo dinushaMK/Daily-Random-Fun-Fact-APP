@@ -1,0 +1,1 @@
+export const isValidName = (name) => /^[A-Za-z]{1,20}$/.test(name);
